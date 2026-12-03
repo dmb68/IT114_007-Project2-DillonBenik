@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">BigIntegerClient</string>
+    <string name="edit_host">Enter hostname</string>
+    <string name="edit_port">Enter port</string>
+    <string name="button_connect">Connect</string>
+    <string name="edit_operation">Enter operation</string>
+    <string name="edit_int1">Enter int1</string>
+    <string name="edit_int2">Enter int2</string>
+    <string name="button_process">Process</string>
+</resources>
